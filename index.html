@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FIFA World Cup 2026 fan website">
+  <title>FIFA World Cup 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="loader">
+    <div class="loader-ball">⚽</div>
+    <p>Loading World Cup...</p>
+  </div>
+
+  <header class="header">
+    <a href="#home" class="logo"><span>26</span> WORLD CUP</a>
+    <button class="menu-btn" aria-label="Open menu">☰  </button>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#teams">Teams</a>
+      <a href="#stadiums">Stadiums</a>
+      <a href="#schedule">Schedule</a>
+    </nav>
+    <a class="ticket-btn" href="#schedule">Explore</a>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">THE BIGGEST FOOTBALL SHOW ON EARTH</p>
+        <h1>FIFA WORLD CUP <span>2026</span></h1>
+        <p class="hero-text">Three nations. One dream. 48 teams ready to make football history across North America.</p>
+        <div class="hero-actions">
+          <a href="#schedule" class="primary-btn">View Schedule <span>→</span></a>
+          <a href="#teams" class="ghost-btn">Explore Teams</a>
+        </div>
+      </div>
+
+      <div class="floating-ball" aria-hidden="true">⚽</div>
+      <div class="hero-card reveal">
+        <span>HOST NATIONS</span>
+        <strong>CANADA · MEXICO · USA</strong>
+      </div>
+      <div class="scroll-down">SCROLL <span>↓</span></div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">WELCOME TO 2026</p>
+        <h2>A NEW ERA OF <span>FOOTBALL</span></h2>
+        <p>Get ready for the first 48-team FIFA World Cup, hosted across Canada, Mexico and the United States.</p>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card reveal"><strong class="counter" data-target="48">0</strong><span>Teams</span>
+        </article>
+        <article class="stat-card reveal"><strong class="counter" data-target="104">0</strong><span>Matches</span>
+        </article>
+        <article class="stat-card reveal"><strong class="counter" data-target="16">0</strong><span>Host Cities</span>
+        </article>
+        <article class="stat-card reveal"><strong class="counter" data-target="3">0</strong><span>Host Nations</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="teams" class="section dark-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">NATIONS UNITED</p>
+        <h2>TEAMS TO <span>WATCH</span></h2>
+      </div>
+      <div class="team-grid">
+        <article class="team-card reveal">
+          <div class="flag">🇧🇷</div>
+          <h3>Brazil</h3>
+          <p>Can they claim another world title?</p>
+        </article>
+        <article class="team-card reveal">
+          <div class="flag">🇦🇷</div>
+          <h3>Argentina</h3>
+          <p>The reigning champions return.</p>
+        </article>
+        <article class="team-card reveal">
+          <div class="flag">🇫🇷</div>
+          <h3>France</h3>
+          <p>A powerhouse chasing another final.</p>
+        </article>
+        <article class="team-card reveal">
+          <div class="flag">🇪🇸</div>
+          <h3>Spain</h3>
+          <p>Technical football with a new generation.</p>
+        </article>
+        <article class="team-card reveal">
+          <div class="flag">🇩🇪</div>
+          <h3>Germany</h3>
+          <p>A giant looking for a comeback.</p>
+        </article>
+        <article class="team-card reveal">
+          <div class="flag">🇵🇹</div>
+          <h3>Portugal</h3>
+          <p>Speed, creativity and ambition.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="stadiums" class="section stadium-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">THE STAGE IS SET</p>
+        <h2>ICONIC <span>STADIUMS</span></h2>
+      </div>
+      <div class="stadium-feature reveal">
+        <img src="assets/stadium.svg" alt="Illustration of a football stadium">
+        <div class="stadium-info">
+          <p class="location">NORTH AMERICA</p>
+          <h3>Where history will be made</h3>
+          <p>From huge modern arenas to legendary football cities, the 2026 tournament will bring the world's game to an
+            incredible collection of venues.</p>
+          <div class="mini-list"><span>🏟️ 16 Cities</span><span>🌎 3 Countries</span><span>⚽ 104 Matches</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule" class="section schedule dark-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">MATCHDAY</p>
+        <h2>FEATURED <span>FIXTURES</span></h2>
+      </div>
+      <div class="match-list">
+        <article class="match reveal">
+          <div><small>GROUP STAGE</small><strong>Brazil</strong></div><span>VS</span>
+          <div class="right"><strong>France</strong><small>FRIDAY · 21:00</small></div>
+        </article>
+        <article class="match reveal">
+          <div><small>GROUP STAGE</small><strong>Argentina</strong></div><span>VS</span>
+          <div class="right"><strong>Spain</strong><small>SATURDAY · 18:00</small></div>
+        </article>
+        <article class="match reveal">
+          <div><small>GROUP STAGE</small><strong>Germany</strong></div><span>VS</span>
+          <div class="right"><strong>Portugal</strong><small>SUNDAY · 20:00</small></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="countdown-section">
+      <div class="countdown-inner reveal">
+        <p class="eyebrow">THE COUNTDOWN IS ON</p>
+        <h2>READY FOR <span>THE KICK-OFF?</span></h2>
+        <div class="countdown" id="countdown">
+          <div><strong id="days">00</strong><span>DAYS</span></div>
+          <div><strong id="hours">00</strong><span>HOURS</span></div>
+          <div><strong id="minutes">00</strong><span>MINUTES</span></div>
+          <div><strong id="seconds">00</strong><span>SECONDS</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo"><span>26</span> WORLD CUP</div>
+    <p>Fan-made FIFA World Cup 2026 concept website.</p>
+    <p>© 2026 — For educational.  </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
